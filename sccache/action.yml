@@ -64,7 +64,7 @@ runs:
 
     # Only trusted runs should have write access to our caches.
     - name: Enable sccache cache writing
-      if: ${{ github.event_name != 'pull_request_target' }}
+      if: ${{ false }}
       shell: bash
       run: echo "SCCACHE_GCS_RW_MODE=READ_WRITE" >> $GITHUB_ENV
 
